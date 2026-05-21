@@ -1,0 +1,9 @@
+Rozdział 5
+
+1.Props to parametr komponentów które pozwalają nam elastycznie konfigurować co dany komponent wyświetla. Różnica między tym jest taka że rzeczy w klamrach to propsy czyli nasze ułatwienie w cudzysłowie przekazujemy stringa a bez przekazujem y liczbę akurat w tym przypadku. W skrócie można to nazwać taką deklaracją zmiennej.
+
+2. Użycie <Alert message="Zapisano zmiany" type="success" dismissible={true} /> wyświetli nam wiadomość Zapisano zmiany wyrenderuje calse alert oraz alert-succes dismissible jest true to wyrenderuje się przycisk.
+
+Użycie <Alert message="Uwaga, błąd!" type="error" /> wyświetli nam wiadomość Uwaga błąd wyrenderuje klase alert alert-error i nie wyrenderuje przycisku
+
+Użycie <Alert message="Wiadomość informacyjna" /> wyświetli nam po prostu wiadomość wiadomość informacyjna w klasie alert aler-info.
